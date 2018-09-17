@@ -1,5 +1,15 @@
 # So you've got a Carduino
 
-I probably wanted to impress you, which obviously worked. You are, after all reading this now. But what is this thing?
+I probably wanted to impress you, which obviously worked. You are, after all reading this page now so I've got your full attention. But what is this thing?
 
-The "Carduino" is a business card of Gergely Takács, that also doubles as a microcontroller prototyping board. In other words, the Carduino is essentially a miniature computer. To use it in its latter function, you will need to populate it with electronic components and this guide is designed to help you with that. 
+The "Carduino" is a business card of [Gergely Takács](http://www.gergelytakacs.com), that also doubles as a microcontroller prototyping board. In other words, the Carduino is essentially a miniature computer with some assembly required. To use it in its latter function, you will need to populate it with electronic components and this guide is designed to help you with that. After assembly the Carduino can be programmed easily with any computer using the [Arduino IDE](https://www.arduino.cc/en/Main/Software), since it is compatible with the [Arduino Nano](https://store.arduino.cc/arduino-nano) single board computer. 
+
+Microcontrollers, such as the one meant for the Carduino are ubiquitous in our modern world. They are cheap single-chip computers governing everything from washing machines to engine control. A microcontroller board such as this can be a basis of many amazing projects, ranging from robotic arms, experimental medical devices to help the blind and to... erm... [fart controlled TV remotes](https://www.instructables.com/id/Fart-Operated-Random-Channel-TV-Remote/).
+
+## Let's complete the Carduino!
+
+The first order of business is to determine the version of the Carduino, that is printed on the PCB.
+
+
+
+
