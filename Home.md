@@ -20,8 +20,11 @@ First, you must open the device programming tool by pressing Ctrl+Shift+P or by 
 Select your programming tool in the Tool drop-down menu, then select the ATmega328P microcontroller from the Device menu and finally, select ISP from the Interface menu. After clicking apply, the connection to the microcontroller is configured. If you click the Read button next to Device signature, a hexadecimal sequence should appear. This means that the connection from your computer via the programmer to the microchip is established.
 ![Connecting](pics/connect.png)
 
+![Connecting](pics/flashing.png)
 
+![Connecting](pics/fuses.png)
 
+![Connecting](pics/warnings.png)
 EXTENDED 0xFF
 HIGH 0xDA
 LOW 0xE0
