@@ -6,11 +6,14 @@ The "Carduino" is a business card of [Gergely Takács](http://www.gergelytakacs.
 
 Microcontrollers, such as the one meant for the Carduino are ubiquitous in our modern world. They are cheap single-chip computers governing everything from washing machines to engine control. A microcontroller board such as this can be a basis of many amazing projects, ranging from robotic arms, experimental medical devices to help the blind and to... erm... [fart controlled TV remotes](https://www.instructables.com/id/Fart-Operated-Random-Channel-TV-Remote/).
 
-## Let's complete the Carduino!
+# Let's complete the Carduino!
 
 The first order of business is to determine the version of the Carduino, that is printed on the PCB.
 
-# Burn bootloader using Atmel Studio 7
+# Complete the hardware
+
+# Burning the Arduino bootloader
+## Burn bootloader using Atmel Studio 7
 
 This tutorial helps you to burn the Arduino bootloader using a programmer and Atmel Studio. 
 
