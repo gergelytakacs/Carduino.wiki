@@ -21,3 +21,10 @@ Select your programming tool in the Tool drop-down menu, then select the ATmega3
 ![Connecting](pics/connect.png)
 
 
+
+EXTENDED 0xFF
+HIGH 0xDA
+LOW 0xE0
+
+
+Verify registers ... OK
