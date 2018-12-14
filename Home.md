@@ -13,6 +13,8 @@ The first order of business is to determine the version of the Carduino, that is
 # Burn bootloader using Atmel Studio 7
 
 This tutorial helps you to burn the Arduino bootloader using a programmer and Atmel Studio. 
+
+First, you must open the device programming tool by pressing Ctrl+Shift+P or by clicking the button that looks like an integrated circuit hit by a lightning bolt:
 ![Programming Button](pics/progbutton.png)
 
 
