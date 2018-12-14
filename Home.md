@@ -38,9 +38,9 @@ Verify registers ... OK
 # Changelog
 
 ## R1 
-* Initial release.
+* Initial release. Limited distribution. Hardware is not functional, see R2 for explanation.
 
-## R1 
+## R2 
 * The crystal oscillator X1 was missing its ground connection on PIN2, this has been added.
 * The ATmega328 RX and TX pins were mistakenly connected to the RX and TX pins of the FTDI232R chip (RX->RX, TX->TX) instead of crossing them. This has been now corrected.
 * The physical board size was changed from the Western Europe standard business card cut size of 85x55 mm to the US standard 89x51 mm.
