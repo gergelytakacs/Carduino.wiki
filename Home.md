@@ -10,6 +10,10 @@ Microcontrollers, such as the one meant for the Carduino are ubiquitous in our m
 
 The first order of business is to determine the version of the Carduino, that is printed on the PCB.
 
+# Burn bootloader using Atmel Studio 7
+
+This tutorial helps you to burn the Arduino bootloader using a programmer and Atmel Studio. 
+
 
 
 
