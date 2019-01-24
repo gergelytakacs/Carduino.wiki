@@ -14,7 +14,11 @@ The first order of business is to determine the version of the Carduino, that is
 
 # Complete the hardware
 
+
+# Plug in FTDI install
+
 # Burning the Arduino bootloader
+
 ## Burn bootloader using Atmel Studio 7
 
 This tutorial helps you to burn the Arduino bootloader using a programmer and Atmel Studio. 
