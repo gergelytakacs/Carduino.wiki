@@ -15,7 +15,7 @@ The first order of business is to determine the version of the Carduino, that is
 # Complete the hardware
 
 
-# Plug in FTDI install
+# Plug in FTDI install, On led lit.
 
 # Burning the Arduino bootloader
 
