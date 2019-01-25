@@ -17,7 +17,6 @@ The first order of business is to determine the version of the Carduino, that is
 
 
 
-# Burning the Arduino bootloader
 
 ## First plug in
 ![Connecting](pics/usbsearch.png)
@@ -25,9 +24,11 @@ The first order of business is to determine the version of the Carduino, that is
 ![Connecting](pics/usbsuccess.png)
 ![Connecting](pics/usbready.png)
 
-## Burn bootloader using Atmel Studio 7
+## Burning the Arduino Bootloader
 
-This tutorial helps you to burn the Arduino bootloader using a programmer and Atmel Studio. 
+### Atmel Studio 7
+
+This tutorial helps you to burn the Arduino bootloader for the "Carduino" using an in-circuit programmer and Atmel Studio. 
 
 First, you must open the device programming tool by pressing Ctrl+Shift+P or by clicking the button that looks like an integrated circuit hit by a lightning bolt:
 ![Programming Button](pics/progbutton.png)
