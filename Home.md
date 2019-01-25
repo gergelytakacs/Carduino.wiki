@@ -15,13 +15,15 @@ The first order of business is to determine the version of the Carduino, that is
 # Complete the hardware
 
 
-# Plug in FTDI install, On led lit.
+
+
+# Burning the Arduino bootloader
+
+## First plug in
 ![Connecting](pics/usbsearch.png)
 ![Connecting](pics/usbinstall.png)
 ![Connecting](pics/usbsuccess.png)
 ![Connecting](pics/usbready.png)
-
-# Burning the Arduino bootloader
 
 ## Burn bootloader using Atmel Studio 7
 
@@ -47,7 +49,8 @@ Lock: 0x0F
 
 
 
-
-
-
 Verify registers ... OK
+
+# Using Your Carduino
+
+
