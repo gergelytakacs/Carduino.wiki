@@ -1,7 +1,7 @@
 # Change log
 
 ## R1 
-* Initial release. Limited distribution. Hardware is not functional, see R2 for explanation.
+* Initial release. Limited distribution of <<10 pcs. Hardware is not functional, see R2 for explanation.
 
 ## R2 
 * The crystal oscillator X1 was missing its ground connection on PIN2, this has been added.
