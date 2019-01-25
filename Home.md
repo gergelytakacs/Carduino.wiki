@@ -18,8 +18,8 @@ The first order of business is to determine the version of the Carduino, that is
 # Plug in FTDI install, On led lit.
 ![Connecting](pics/usbsearch.png)
 ![Connecting](pics/usbinstall.png)
-![Connecting](pics/usbready.png)
 ![Connecting](pics/usbsuccess.png)
+![Connecting](pics/usbready.png)
 
 # Burning the Arduino bootloader
 
