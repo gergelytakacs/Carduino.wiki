@@ -32,11 +32,18 @@ Select your programming tool in the Tool drop-down menu, then select the ATmega3
 ![Connecting](pics/flashing.png)
 
 ![Connecting](pics/fuses.png)
-
-![Connecting](pics/warnings.png)
 EXTENDED 0x05
 HIGH 0xDA
 LOW 0xE0
+
+![Connecting](pics/locks.png)
 Lock: 0x0F
+
+![Connecting](pics/warnings.png)
+
+
+
+
+
 
 Verify registers ... OK
