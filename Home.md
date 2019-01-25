@@ -1,4 +1,4 @@
-# So you've got a Carduino
+# So you've got a Carduino...
 
 I probably wanted to impress you, which obviously worked. You are, after all reading this page now so I've got your full attention.
 
