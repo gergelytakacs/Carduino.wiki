@@ -64,15 +64,15 @@ So, I will assume you have the freely available Atmel Studio installed on your c
 
 Connect the six pin ICSP female header to the ICSP male pins on the Carduino. The dimple on the programming header should point upwards to the top of the PCB. Some programmers, such as the Atmel Ice do not provide power to the programmed MCU, thus the Carduino should be connected to the computer for power. If there is a LED indicator for power on the programmer, this should be on by now.
 
-First, you must open the device programming tool by pressing Ctrl+Shift+P or by clicking the button that looks like an integrated circuit hit by a lightning bolt:
+First, you must open the device programming tool by pressing `Ctrl+Shift+P` or by clicking the button that looks like an integrated circuit hit by a lightning bolt:
 
 ![Programming Button](pics/progbutton.png)
 
-Select your programming tool in the Tool drop-down menu, then select the atMega 328P microcontroller from the Device menu and finally, select your ISP from the Interface menu. After clicking apply, the connection to the microcontroller is configured. If you click the Read button next to Device signature, a hexadecimal sequence should appear. This sequence (0x1E950F) indicates the particular type of chip. If you have succeeded, that is good news, since it means that the connection from your computer via the programmer to the microchip is established.
+Select your programming tool in the Tool drop-down menu, then select the atMega 328P microcontroller from the Device menu and finally, select your ISP from the Interface menu. After clicking apply, the connection to the microcontroller is configured. If you click the Read button next to Device signature, a hexadecimal sequence should appear. This sequence (`0x1E950F`) indicates the particular type of chip. If you have succeeded, that is good news, since it means that the connection from your computer via the programmer to the microchip is established.
 
 ![Connecting](pics/connect.png)
 
-Now you will need to switch to the "Memories" tab by the menu on the left. In `Flash` click on the three dots and navigate to the bootloader *.hex file. The file called `ATmegaBOOT_168_atmega328.hex` contains the functionality that allows the Arduino IDE to program the MCU without an ICSP. This bootloader can be found in the installation directory of the Arduino IDE or I have included a copy in this repository.
+Now you will need to switch to the `Memories` tab by the menu on the left. In `Flash` click on the three dots and navigate to the bootloader *.hex file. The file called `ATmegaBOOT_168_atmega328.hex` contains the functionality that allows the Arduino IDE to program the MCU without an ICSP. This bootloader can be found in the installation directory of the Arduino IDE or I have included a copy in this repository.
 
 Navigate to the file and click `Program`. After some messages, the window should say `Verifying Flash ... OK` or something similar, indicating that the bootloader has been flashed to the microcontroller.
 
