@@ -72,20 +72,20 @@ Select your programming tool in the Tool drop-down menu, then select the atMega 
 
 ![Connecting](pics/connect.png)
 
-Now you will need to switch to the "Memories" tab by the menu on the left. In "Flash" click on the three dots and navigate to the bootloader *.hex file. The file called ATmegaBOOT_168_atmega328.hex contains the functionality that allows the Arduino IDE to program the MCU without an ICSP. This bootloader can be found in the installation directory of the Arduino IDE or I have included a copy in this repository.
+Now you will need to switch to the "Memories" tab by the menu on the left. In `Flash` click on the three dots and navigate to the bootloader *.hex file. The file called `ATmegaBOOT_168_atmega328.hex` contains the functionality that allows the Arduino IDE to program the MCU without an ICSP. This bootloader can be found in the installation directory of the Arduino IDE or I have included a copy in this repository.
 
-Navigate to the file and click "Program". After some messages, the window should say "Verifying Flash...OK" or something similar, indicating that the bootloader has been flashed to the microcontroller.
+Navigate to the file and click `Program`. After some messages, the window should say `Verifying Flash ... OK` or something similar, indicating that the bootloader has been flashed to the microcontroller.
 
 ![Connecting](pics/flashing.png)
 
-We are not quite finished yet. Navigate to the "Fuses" option in the menu to your left. The fuses will configure some very basic options for the microcontroller, including the source of the clock signal.
+We are not quite finished yet. Navigate to the `Fuses` option in the menu to your left. The fuses will configure some very basic options for the microcontroller, including the source of the clock signal.
 
 A word of caution for those using this tutorial for a generic Arduino Nano. The Carudino uses an oscillator not a crystal for its clock signal. If you use the fuse settings below, you will brick your device and cannot make it work again unless you can find a full-swing TTL signal to apply to the correct pin. So the fuses settings shown belove are _not valid for the Arduino Nano_.
 
 That said, we want to configure a boot Flash size of 1024, and more importantly an external clock signal. The correct fuse settings are
 `EXTENDED 0x05`
 `HIGH 0xDA`
-`LOW 0xE0`
+`LOW 0xE0`.
 
 ![Connecting](pics/fuses.png)
 
@@ -93,11 +93,11 @@ Click on program, and a warning will pop up. This, essentially, just lets you kn
 
 ![Connecting](pics/warnings.png)
 
-Confirming the operation by clicking "Continue" will set the fuses. The window will let you know that the correct fuses have been set by listing "Verifying registers ... OK". 
+Confirming the operation by clicking `Continue` will set the fuses. The window will let you know that the correct fuses have been set by listing `Verifying registers ... OK`. 
 
-Almost done, but we should now set the lock bits. Click to the "Lock bits" menu option on the left and set 
-`LOCKBIT: 0x0F`
-then hit "Program". If all went well, you will see "Verify registers ... OK". 
+Almost done, but we should now set the lock bits. Click to the `Lock bits` menu option on the left and set 
+`LOCKBIT: 0x0F`,
+then hit `Program`. If all went well, you will see `Verify registers ... OK` again. 
 
 ![Connecting](pics/locks.png)
 
