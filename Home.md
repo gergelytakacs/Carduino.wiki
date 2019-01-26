@@ -47,22 +47,28 @@ However, the Carduino is not complete yet, because the 328p does not contain the
 This tutorial helps you to burn the Arduino bootloader for the "Carduino" using an in-circuit programmer and Atmel Studio. 
 
 First, you must open the device programming tool by pressing Ctrl+Shift+P or by clicking the button that looks like an integrated circuit hit by a lightning bolt:
+
 ![Programming Button](pics/progbutton.png)
 
 Select your programming tool in the Tool drop-down menu, then select the ATmega328P microcontroller from the Device menu and finally, select ISP from the Interface menu. After clicking apply, the connection to the microcontroller is configured. If you click the Read button next to Device signature, a hexadecimal sequence should appear. This means that the connection from your computer via the programmer to the microchip is established.
+
 ![Connecting](pics/connect.png)
 
 ![Connecting](pics/flashing.png)
 
 ![Connecting](pics/fuses.png)
+
 EXTENDED 0x05
 HIGH 0xDA
 LOW 0xE0
 
+![Connecting](pics/warnings.png)
+
 ![Connecting](pics/locks.png)
+
 Lock: 0x0F
 
-![Connecting](pics/warnings.png)
+
 
 
 
