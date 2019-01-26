@@ -24,6 +24,7 @@ After soldering the components it is time to plug your Carduino into the compute
 
 In case the "ON" LED has lit up the next milestone is setting up the communication with your computer. On a Windows machine the operating system should recognize the FTDI USB-Serial converter chip and begin searching for the correct drivers:
 ![Connecting](pics/usbsearch.png)
+
 If this is happening, that means that the connection to the FTDI chip itself is correct. Otherwise check the USB connector pins and the FTDI chip itself. This IC is quite densely pitched, it is easy to mis-align the pins on the PCB or bridge them with solder. If the search for the correct drivers has begun, you can check the progress; it should first recognize the FTDI chip, then install it as an USB-Serial interface:
 ![Connecting](pics/usbinstall.png)
 
