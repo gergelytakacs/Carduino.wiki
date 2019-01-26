@@ -72,6 +72,8 @@ Lock: 0x0F
 
 Verify registers ... OK
 
-# Using Your Carduino
+# First use
+
+If all went well, your Carduino is complete. You can use it like any other Arduino device and program it through the Arduino IDE.
 
 
