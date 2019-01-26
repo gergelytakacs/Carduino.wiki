@@ -16,13 +16,21 @@ The first order of business is to determine the version of the Carduino, that is
 
 
 
-
+# Completing the Software
 
 ## First plug in
+
+After soldering the components it is time to plug your Carduino into the computer for the first time. The LED marked with "ON" (the top one) should light up. If this has not happened, I suggest you go back checking the connections of the components near the power supply circuitry clustered to the right side of the device. Are the USB connector pins soldered properly? Isn't the protection diode backwards?
+
+In case the "ON" LED has lit up the next milestone is setting up the communication with your computer. On a Windows machine the operating system should recognize the FTDI USB-Serial converter chip and begin searching for the correct drivers:
 ![Connecting](pics/usbsearch.png)
+If this is happening, that means that the connection to the FTDI chip itself is correct. Otherwise check the USB connector pins and the FTDI chip itself. This IC is quite densely pitched, it is easy to mis-align the pins on the PCB or bridge them with solder. If the search for the correct drivers has begun, you can check the progress; it should first recognize the FTDI chip, then install it as an USB-Serial interface:
 ![Connecting](pics/usbinstall.png)
+Upon a successful installation, the computer will announce the virtual COM port. The number will likely differ on your own computer, but you should remember - as this will be needed in the Arduino IDE as well...
 ![Connecting](pics/usbsuccess.png)
+After the driver installation is finished, the FTDI chip is ready to be used.
 ![Connecting](pics/usbready.png)
+However, the Carduino is not complete yet, because the 328p does not contain the bootloader yet.
 
 ## Burning the Arduino Bootloader
 
