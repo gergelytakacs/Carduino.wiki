@@ -68,29 +68,40 @@ First, you must open the device programming tool by pressing Ctrl+Shift+P or by 
 
 ![Programming Button](pics/progbutton.png)
 
-Select your programming tool in the Tool drop-down menu, then select the atMega 328P microcontroller from the Device menu and finally, select your ISP from the Interface menu. After clicking apply, the connection to the microcontroller is configured. If you click the Read button next to Device signature, a hexadecimal sequence should appear. This sequence () indicates the particular type of chip. If you have succeeded, that is good news, since it means that the connection from your computer via the programmer to the microchip is established.
+Select your programming tool in the Tool drop-down menu, then select the atMega 328P microcontroller from the Device menu and finally, select your ISP from the Interface menu. After clicking apply, the connection to the microcontroller is configured. If you click the Read button next to Device signature, a hexadecimal sequence should appear. This sequence (0x1E950F) indicates the particular type of chip. If you have succeeded, that is good news, since it means that the connection from your computer via the programmer to the microchip is established.
 
 ![Connecting](pics/connect.png)
 
+Now you will need to switch to the "Memories" tab by the menu on the left. In "Flash" click on the three dots and navigate to the bootloader *.hex file. The file called ATmegaBOOT_168_atmega328.hex contains the functionality that allows the Arduino IDE to program the MCU without an ICSP. This bootloader can be found in the installation directory of the Arduino IDE or I have included a copy in this repository.
+
+Navigate to the file and click "Program". After some messages, the window should say "Verifying Flash...OK" or something similar, indicating that the bootloader has been flashed to the microcontroller.
+
 ![Connecting](pics/flashing.png)
+
+We are not quite finished yet. Navigate to the "Fuses" option in the menu to your left. The fuses will configure some very basic options for the microcontroller, including the source of the clock signal.
+
+A word of caution for those using this tutorial for a generic Arduino Nano. The Carudino uses an oscillator not a crystal for its clock signal. If you use the fuse settings below, you will brick your device and cannot make it work again unless you can find a full-swing TTL signal to apply to the correct pin. So the fuses settings shown belove are _not valid for the Arduino Nano_.
+
+That said, we want to configure a boot Flash size of 1024, and more importantly an external clock signal. The correct fuse settings are
+`EXTENDED 0x05`
+`HIGH 0xDA`
+`LOW 0xE0`
 
 ![Connecting](pics/fuses.png)
 
-EXTENDED 0x05
-HIGH 0xDA
-LOW 0xE0
+Click on program, and a warning will pop up. This, essentially, just lets you know that unless the correct physical clock source is supplied to the MCU, it will stop working. This includes any attempts to program it or correct the fuses. You can make sure that the oscillator works by hooking it up to an oscilloscope. You should see a 16 MHz triangle signal.
 
 ![Connecting](pics/warnings.png)
 
+Confirming the operation by clicking "Continue" will set the fuses. The window will let you know that the correct fuses have been set by listing "Verifying registers ... OK". 
+
+Almost done, but we should now set the lock bits. Click to the "Lock bits" menu option on the left and set 
+`LOCKBIT: 0x0F`
+then hit "Program". If all went well, you will see "Verify registers ... OK". 
+
 ![Connecting](pics/locks.png)
 
-Lock: 0x0F
-
-
-
-
-
-Verify registers ... OK
+The bootloader is now in place and you can close Atmel Studio and remove the ICSP header.
 
 # First use
 
