@@ -12,13 +12,13 @@ Microcontrollers, such as the one meant for the Carduino are ubiquitous in our m
 
 The first order of business is to determine the version of the Carduino, that is printed on the PCB.
 
-# Complete the hardware
+## Complete the hardware
 
 
 
-# Completing the Software
+## Completing the Software
 
-## First plug in
+### First plug in
 
 After soldering the components it is time to plug your Carduino into the computer for the first time. The LED marked with "ON" (the top one) should light up. If this has not happened, I suggest you go back checking the connections of the components near the power supply circuitry clustered to the right side of the device. Are the USB connector pins soldered properly? Isn't the protection diode backwards?
 
@@ -40,9 +40,7 @@ After the driver installation is finished, the FTDI chip is ready to be used.
 
 However, the Carduino is not complete yet, because the 328p does not contain the bootloader.
 
-## Burning the Arduino Bootloader
-
-### Atmel Studio 7
+### Burning the Arduino Bootloader
 
 This tutorial helps you to burn the Arduino bootloader for the "Carduino" using an in-circuit programmer and Atmel Studio. 
 
