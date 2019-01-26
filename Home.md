@@ -26,10 +26,13 @@ In case the "ON" LED has lit up the next milestone is setting up the communicati
 ![Connecting](pics/usbsearch.png)
 If this is happening, that means that the connection to the FTDI chip itself is correct. Otherwise check the USB connector pins and the FTDI chip itself. This IC is quite densely pitched, it is easy to mis-align the pins on the PCB or bridge them with solder. If the search for the correct drivers has begun, you can check the progress; it should first recognize the FTDI chip, then install it as an USB-Serial interface:
 ![Connecting](pics/usbinstall.png)
+
 Upon a successful installation, the computer will announce the virtual COM port. The number will likely differ on your own computer, but you should remember - as this will be needed in the Arduino IDE as well...
 ![Connecting](pics/usbsuccess.png)
+
 After the driver installation is finished, the FTDI chip is ready to be used.
 ![Connecting](pics/usbready.png)
+
 However, the Carduino is not complete yet, because the 328p does not contain the bootloader yet.
 
 ## Burning the Arduino Bootloader
