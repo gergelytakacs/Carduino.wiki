@@ -107,4 +107,8 @@ The bootloader is now in place and you can close Atmel Studio and remove the ICS
 
 If all went well, your Carduino is complete. You can use it like any other Arduino device and program it through the Arduino IDE.
 
+![Connecting](pics/ArduinoBoard.png)
 
+![Connecting](pics/ArduinoProcessor.png)
+
+![Connecting](pics/ArduinoBoard.png)
