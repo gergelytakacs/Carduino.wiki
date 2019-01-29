@@ -120,3 +120,22 @@ The last thing to do is to tell the Arduino IDE which virtual serial communicati
 ![Connecting](pics/ArduinoBoard.png)
 
 Before you upload your first program, make sure that the lower right corner of the Arduino IDE says `Arduino Nano, ATmega328P (Old Bootloader) on COMx`, where `x` is the location of the Carduino.
+
+![Connecting](pics/ArduinoStatus.png)
+
+Now its time to test the board with the "Hello World" of the embedded world: blinking the onboard LED. For this, navigate to `File->Examples->01.Basics->Blink`, or copy the code below to the editor:
+```
+void setup() {
+  pinMode(13, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(13, HIGH);   
+  delay(1000);             
+  digitalWrite(13, LOW);    
+  delay(1000);              
+}
+```
+All you have to do is hit the button that looks like an arrow pointing to the left, alternatively navigate to `Sketch->Upload`or hit `Ctrl+U` and your program is flashed to the Carduino. The onboard LED should now blink, meaning that the Carduino is ready for more advanced and exciting projects.
+
+If, at this stage, the Arduino IDE shows some sort of communication error, you must go back to the previous steps. The error may be hardware related, then you should carefully check the connections on the USB connector (unlikely if the operating system recognized the chip) and the FTDI chip itself. Make sure that the microcontroller is aligned and soldered correctly. The other possibility is that you have a software error or some of the fuses are set incorrectly. Try to re-flash the bootloader and set the correct fuses. 
