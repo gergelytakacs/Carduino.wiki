@@ -107,8 +107,16 @@ The bootloader is now in place and you can close Atmel Studio and remove the ICS
 
 If all went well, your Carduino is complete. You can use it like any other Arduino device and program it through the Arduino IDE.
 
+First you must select the type of board to program. The Carduino is fully compatible with the Arduino Nano, so go to `Tools->Board` and select `Arduino Nano`.
+
 ![Connecting](pics/ArduinoBoard.png)
+
+The bootloader we flashed to the device is known as the "old" bootloader. To select the type of processor and bootloader, go to `Tools->Processor` and select `ATmega328P (Old Bootloader)`.
 
 ![Connecting](pics/ArduinoProcessor.png)
 
+The last thing to do is to tell the Arduino IDE which virtual serial communication port should it use to communicate with the Carduino. This can be set in `Tools->Port` to the correct port, e.g. `COM23` but of course yours is likely to differ in the number.
+
 ![Connecting](pics/ArduinoBoard.png)
+
+Before you upload your first program, make sure that the lower right corner of the Arduino IDE says `Arduino Nano, ATmega328P (Old Bootloader) on COMx`, where `x` is the location of the Carduino.
