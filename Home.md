@@ -165,8 +165,13 @@ If, at this stage, the Arduino IDE shows some sort of communication error, you m
 As the logo on the back of the Carduino indicates, this device is open-source and you can find everything necessary to understand its design here.
 
 ## Schematics
+
+The PDF printout of the Carduino schematics can be downloaded from [here](https://github.com/gergelytakacs/Carduino/blob/master/R2/Schematics.pdf).
+
 ![Schematics](pics/schematics.png)
 
 ## Printed circuit board
 
 ## Production files
+
+The production-ready CAM files for the PCB can be downloaded [here](https://github.com/gergelytakacs/Carduino/blob/master/R2/Carduino.ZIP).
