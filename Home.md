@@ -16,7 +16,7 @@ Microcontrollers, such as the one meant for the Carduino are ubiquitous in our m
 
 The first order of business is to determine the version of the Carduino, that is printed on the PCB.
 
-## Complete the hardware
+## Completing the hardware
 
 To complete the Carduino you will need an assortment of parts and equipment to mount these on the PCB.
 
