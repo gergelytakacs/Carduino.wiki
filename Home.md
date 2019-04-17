@@ -165,6 +165,7 @@ If, at this stage, the Arduino IDE shows some sort of communication error, you m
 As the logo on the back of the Carduino indicates, this device is open-source and you can find everything necessary to understand its design here.
 
 ## Schematics
+[Schematics](pics/schematics.jpg)
 
 ## Printed circuit board
 
