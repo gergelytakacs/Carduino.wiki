@@ -4,7 +4,7 @@
 
 I probably wanted to impress you, which obviously worked... After all, you took the trouble of following the link printed at the back of the business card and are reading this page.
 
-**_But what is this thing?**_
+_But what is this thing?_
 
 The "Carduino" is a business card of [Gergely Takács](http://www.gergelytakacs.com), that also doubles as a microcontroller prototyping board. In other words, the Carduino is essentially a miniature computer with some assembly required. To use it in its latter function, you will need to populate it with electronic components and this guide is designed to help you with that. After assembly the Carduino can be programmed easily with any computer using the [Arduino IDE](https://www.arduino.cc/en/Main/Software), since it is compatible with the [Arduino Nano](https://store.arduino.cc/arduino-nano) single board computer. 
 
