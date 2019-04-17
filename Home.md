@@ -26,19 +26,19 @@ The part list required to assemble the Carduino R2 is shown below. Note that in 
 
 | Name              | Pcs. | Designator     | Detail                         | Part no. (e.g.)   |
 |-------------------|------|----------------|--------------------------------|-------------------|
-| Microcontroller   | 1    | U1             | ATMEGA328P, TQPF32             | ATMEGA328P-AU     |
-| Oscillator        | 1    | X1             | CFPS-72, 16 MHz,  SMD          | SPXO018034        |
-| USB connector     | 1    | J2             | USB B micro socket, SMD, 5 pin | 1981568-1         |
-| USB-UART          | 1    | U3             | FTDI FT232RL, SSOP28           | FT232RL-REEL      |
-| Fuse              | 1    | F1             | 500 mA, 0805                   | SR050-06          |
-| LED               | 4    | D1-D4          | 0805, RED                      | OSR50805C1E       |
-| ICSP connector    | 1    | J1             | 3x2 male header, 0.1" pitch    | DS1021-2*3SF1-1   |
-| Voltage regulator | 1    | U2             | 5 V, 0.95 A, SOT223            | LD1117S50-TR      |
-| Push button       | 1    | SW1            | tactile, 4.5 x 6.5 mm    pitch | 1301.9301         |
-| Capacitor         | 2    | C2, C5         | 4.7 uF, Tantalum, Case B       | 293D475X9025B2TE3 |
-| Capacitor         | 5    | C1,C3,C4,C6,C7 | ceramic, MLCC 0.1 uF, 0805     | C0805C104K3RACTU  |
-| Resistor          | 7    | R1-R7          | 1 k, 0805                      | HP05W3F1001T5E    |
-| Diode             | 1    | D5             | Schottky, DO220AA              | SS1P3L-M3/84A     |
+| Microcontroller   | 1    | U1             | ATMEGA328P, TQPF32             | [ATMEGA328P-AU](https://www.tme.eu/en/details/atmega328p-au/8-bit-avr-family/microchip-atmel/#)     |
+| Oscillator        | 1    | X1             | CFPS-72, 16 MHz,  SMD          | [SPXO018034](https://www.tme.eu/en/details/cfps-72-16m/smd-quartz-generators/iqd-frequency-products/lf-spxo018034/)        |
+| USB connector     | 1    | J2             | USB B micro socket, SMD, 5 pin | [1981568-1](https://www.tme.eu/en/details/1981568-1/usb-ieee1394-connectors/te-connectivity/?utm_source=octopart.com&utm_medium=cpc&utm_campaign=compare-2018-08)         |
+| USB-UART          | 1    | U3             | FTDI FT232RL, SSOP28           | [FT232RL-REEL](https://www.tme.eu/en/details/ft232rl/usb-integrated-circuits/ftdi/ft232rl-reel/)      |
+| Fuse              | 1    | F1             | 500 mA, 0805                   | [SR050-06](https://www.tme.eu/en/details/sr050-06/smd-polymer-fuses/ece/)          |
+| LED               | 4    | D1-D4          | 0805, RED                      | [OSR50805C1E](https://www.tme.eu/en/details/osr50805c1e/smd-colour-leds/optosupply/)       |
+| ICSP connector    | 1    | J1             | 3x2 male header, 0.1" pitch    | [DS1021-2*3SF1-1](https://www.tme.eu/en/details/zl202-6g/pin-headers/connfly/ds1021-2-3sf1-1/)   |
+| Voltage regulator | 1    | U2             | 5 V, 0.95 A, SOT223            | [LD1117S50-TR](https://www.tme.eu/en/details/ld1117s50-tr/ldo-unregulated-voltage-regulators/st-microelectronics/)      |
+| Push button       | 1    | SW1            | tactile, 4.5 x 6.5 mm    pitch | [1301.9301](https://www.tme.eu/en/details/1301.9301/microswitches-tact/schurter/)         |
+| Capacitor         | 2    | C2, C5         | 4.7 uF, Tantalum, Case B       | [293D475X9025B2TE3](https://www.tme.eu/en/details/293d475x9025b2te3/smd-tantalum-capacitors/vishay/) |
+| Capacitor         | 5    | C1,C3,C4,C6,C7 | ceramic, MLCC 0.1 uF, 0805     | [C0805C104K3RACTU](https://www.tme.eu/en/details/c0805c104k3rac/0805-mlcc-smd-capacitors/kemet/c0805c104k3ractu/)  |
+| Resistor          | 7    | R1-R7          | 1 k, 0805                      | [HP05W3F1001T5E](https://www.tme.eu/en/details/hp05-1k1%2525/0805-smd-resistors/royal-ohm/hp05w3f1001t5e/)    |
+| Diode             | 1    | D5             | Schottky, DO220AA              | [SS1P3L-M3/84A](https://www.tme.eu/en/details/ss1p3l/smd-schottky-diodes/vishay/ss1p3l-m3-84a/)    |
 
 ### Soldering tips
 
