@@ -176,6 +176,8 @@ The bottom right corner of the schematic documentation shows the USB connector a
 
 ## Printed circuit board
 
+The PCB design is limited to two layers, first because no more is needed in reality and also to minimize the cost of the business cards. The arrangement of the components is, of-course, subjected to the original intent of the device: it is after all a business card. Thus, all components are located on the top layer only and are arranged close to the bottom edge as possible, to make room for the silkscreen imprint of the logo and other information. A denser arrangement of components is naturally possible, however, I have tried to make hand-soldering relatively easy.
+
 ## Production files
 
 The production-ready CAM files for the PCB can be downloaded [here](https://github.com/gergelytakacs/Carduino/blob/master/R2/Carduino.ZIP).
