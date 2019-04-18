@@ -35,9 +35,9 @@ The part list required to assemble the Carduino R2 is shown below. Note that in 
 | ICSP connector    | 1    | J1             | 3x2 male header, 0.1" pitch    | [DS1021-2*3SF1-1](https://www.tme.eu/en/details/zl202-6g/pin-headers/connfly/ds1021-2-3sf1-1/)   |
 | Voltage regulator | 1    | U2             | 5 V, 0.95 A, SOT223            | [LD1117S50-TR](https://www.tme.eu/en/details/ld1117s50-tr/ldo-unregulated-voltage-regulators/st-microelectronics/)      |
 | Push button       | 1    | SW1            | tactile, 4.5 x 6.5 mm    pitch | [1301.9301](https://www.tme.eu/en/details/1301.9301/microswitches-tact/schurter/)         |
-| Capacitor         | 2    | C2, C5         | 4.7 uF, Tantalum, Case B       | [293D475X9025B2TE3](https://www.tme.eu/en/details/293d475x9025b2te3/smd-tantalum-capacitors/vishay/) |
-| Capacitor         | 5    | C1,C3,C4,C6,C7 | ceramic, MLCC 0.1 uF, 0805     | [C0805C104K3RACTU](https://www.tme.eu/en/details/c0805c104k3rac/0805-mlcc-smd-capacitors/kemet/c0805c104k3ractu/)  |
-| Resistor          | 7    | R1-R7          | 1 k, 0805                      | [HP05W3F1001T5E](https://www.tme.eu/en/details/hp05-1k1%2525/0805-smd-resistors/royal-ohm/hp05w3f1001t5e/)    |
+| Capacitor         | 2    | C2, C5         | 4.7 μF, Tantalum, Case B       | [293D475X9025B2TE3](https://www.tme.eu/en/details/293d475x9025b2te3/smd-tantalum-capacitors/vishay/) |
+| Capacitor         | 5    | C1,C3,C4,C6,C7 | ceramic, MLCC 0.1 μF, 0805     | [C0805C104K3RACTU](https://www.tme.eu/en/details/c0805c104k3rac/0805-mlcc-smd-capacitors/kemet/c0805c104k3ractu/)  |
+| Resistor          | 7    | R1-R7          | 1 kΩ, 0805                      | [HP05W3F1001T5E](https://www.tme.eu/en/details/hp05-1k1%2525/0805-smd-resistors/royal-ohm/hp05w3f1001t5e/)    |
 | Diode             | 1    | D5             | Schottky, DO220AA              | [SS1P3L-M3/84A](https://www.tme.eu/en/details/ss1p3l/smd-schottky-diodes/vishay/ss1p3l-m3-84a/)    |
 
 ### Soldering tips
@@ -162,11 +162,15 @@ If, at this stage, the Arduino IDE shows some sort of communication error, you m
 
 # Carduino design
 
-As the logo on the back of the Carduino indicates, this device is open-source and you can find everything necessary to understand its design here.
+As the logo on the back of the Carduino indicates, this device is open-source and you can find everything necessary to understand its design here. The Carduino is essentially an [Arduino Nano](https://store.arduino.cc/arduino-nano), thus its design has been based on the [Arduino Nano revision 3.2](https://www.arduino.cc/en/uploads/Main/Arduino_Nano-Rev3.2-SCH.pdf). This in turn has been founded on the design made by [Gravitech](http://www.gravitech.us/), thus the Carduino stands on the shoulders of giants. All of these devices, just like the Carduino, are released under the [Creative Commons Share Alike 3.0 License](https://creativecommons.org/licenses/by/3.0/).
 
 ## Schematics
 
-The PDF printout of the Carduino schematics can be downloaded from [here](https://github.com/gergelytakacs/Carduino/blob/master/R2/Schematics.pdf).
+The PDF printout of the Carduino schematics can be downloaded from [here](https://github.com/gergelytakacs/Carduino/blob/master/R2/Schematics.pdf). The schematic representation of the Carduino is divided into various sub-units. Let us start from the top left corner, where you can find the programming connector (ICSP), which is directly hooked up to the microcontroller. Below that is the power supply circuitry with the voltage regulator chip in the middle. This takes the voltage source from USB and pre-filters it with a 4.7 μF then a 0.1 μF capacitor. The output of the chip is post-filtered by the same couple of capacitors in a reversed order. Below the power unit are the LED indicators for RX, TX, power and the customary programmable `D13` indicator. The voltage to the LED is modified by the 1 kΩ series resistors. Below that is the representation of the standard 0.1" pitch header connector on the sides of the Carduino. These map the customary notation of Arduino pins to the actual I/O of the microcontroller. The last unit on the bottom left is a Schottky diode, essentially in the role of a voltage auto-selector.
+
+Move on to the microcontroller itself. The power to the microcontroller is supplied by the circuitry described above. The analog reference includes a decoupling capacitor, while the serial line is connected to the FTDI chip through 1 kΩ resistors. Instead of a crystal, this design uses a full-swing oscillator connected to the `OSC1` pin of the MCU. The oscillator itself needs a voltage source and a ground connection, while its pin no. 1 remains unconnected. Last, but not least the reset circuitry of the MCU is pulled high by a fairly strong 1 kΩ resistor, this is then connected to the tactile switch for manual reset.
+
+The bottom right corner of the schematic documentation shows the USB connector and the USB to serial converter chip. As power is normally drawn from the USB, a polyfuse protects the device and the computer from unintentional short circuits. The USB connector then is connected to the common ground and the two communication lines are hooked up to the FTDI chip. The chip provides the 3.3V regulated output, this is connected to the `3V3` pin through a decoupling capacitor. On the "output" side, the FTDI chip is cross-connected with the MCU using the serial line, while input and output activity is signified by the LED described above.
 
 ![Schematics](pics/schematics.png)
 
